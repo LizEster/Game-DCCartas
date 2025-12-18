@@ -1,0 +1,13 @@
+normal
+Liz
+13
+0
+Montapatos,Caballero,Cañón
+Montapatos,Caballero,Cañón,Duendes,Maldecidor Duende,Antimuros IngUC
+
+Crok
+409
+409
+56
+0.7
+0.5
